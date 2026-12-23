@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[Spring]]></title><description><![CDATA[Level up your Java code and explore what Spring can do for you.]]></description><link>https://spring.io</link><generator>GatsbyJS</generator><lastBuildDate>Wed, 23 Dec 2026 03:48:15 GMT</lastBuildDate><item><title><![CDATA[This Week in Spring - December 22nd, 2026]]></title><link>https://spring.io/blog/2026/12/22/this-week-in-spring-december-22nd-2026</link><guid isPermaLink="true">https://spring.io/blog/2026/12/22/this-week-in-spring-december-22nd-2026</guid><dc:creator><![CDATA[joshlong]]></dc:creator><pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;Hi, Spring fans! Happy holidays to you! It&apos;s the last installment of &lt;em&gt;This Week in Spring&lt;/em&gt; before Christmas arrives, and I am so looking forward to spending the holiday surrounded by family, friends, and amazing reading. And we&apos;ve got exactly that for you, in this week&apos;s roundup, too! Let&apos;s dive right in.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://lnkd.in/p/gftVeNaj&quot;&gt;Retro Commodore 64 Project with Networked AI&lt;/a&gt; - Greg Meyer describes a retro Commodore 64 project that started as a modern coding demo and grew into a larger effort with networked play and AI features. He says the work is about 70% complete and spans everything from low-level C code to Spring AI agents, inspired in part by his interest in playing classic games like Archon over a network.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://lnkd.in/p/gkjfM3Qn&quot;&gt;Spring AI Users Must Replace Deprecated Model&lt;/a&gt; - Craig Walls warns that OpenAI has deprecated gpt-5-mini, which Spring AI uses as its default OpenAI model, so developers should explicitly configure a different model such as gpt-6.1-terra. The post also includes a comment suggesting teams pin model names per environment and add startup checks against the provider’s model list to avoid production issues.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://lnkd.in/p/gRcGTqYh&quot;&gt;javadocs.dev MCP Added to Claude Directory&lt;/a&gt; - This is a LinkedIn post from James Ward announcing that the javadocs.dev MCP has been added to the Claude Connector Directory. The page is mostly a brief social post with engagement controls and a prompt to sign in to view or add comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://lnkd.in/p/g_NQv5Gk&quot;&gt;Spring AI Agent Progress Reporting&lt;/a&gt; - Craig Walls introduces a Spring AI recipe showing how agent event listeners can report execution progress during longer agentic workflows. The post emphasizes keeping users informed while an agent works, rather than leaving them waiting with no feedback.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://spring.io/blog/2026/12/17/forwarded-headers-safer-defaults&quot;&gt;The X-Forwarded- vs Forwarded Header Conundrum&lt;/a&gt; - Spring is changing its forwarded-header handling to safer defaults because trusted proxies should be the only source of these headers. Spring Framework 7.1 and Spring Boot 4.2 add explicit support for choosing either X-Forwarded-* or the standard Forwarded header, with X-Forwarded-Prefix handled separately and disabled by default. The post also recommends that proxies at the trust boundary remove or overwrite any forwarded headers coming from clients.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://thetalkingapp.medium.com/spring-ai-recipe-building-a-custom-agent-harness-with-modelgraphagent-7235f3306154&quot;&gt;Building a custom agent harness, another amazing recipe from Craig Walls&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://youtube.com/watch?v=5IE3rqkGtGQ&amp;#x26;is=ka1xItsD2Fajexy9&quot;&gt;I liked this one! A quick look at the time - the context - in which Spring emerged&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.broadcom.com/company/news/articles/oss-security/safe-to-patch-engineering-discipline-wins-2027&quot;&gt;Safe to Patch: Why Engineering Discipline Wins in 2027 - Broadcom Newsroom&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://happypathprogramming.com/episodes/127-spring-ai-agents-with-josh-long.html&quot;&gt;#127 Spring AI Agents with Josh Long — Happy Path Programming&lt;/a&gt; - This episode features Josh Long discussing Spring AI and the new Spring AI Agent layer, which adds workflow orchestration on top of Spring AI’s core model integration. They cover why frameworks still matter in AI development, especially for enterprise consistency, security, observability, and avoiding brittle vibe-coded infrastructure. The conversation also explores agent graphs, human-in-the-loop steps, System 1 classification models like JEV, and exposing agents as remote A2A services.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://lnkd.in/p/gcGTamSe&quot;&gt;Java Garbage Talk with Kirk Pepperdine&lt;/a&gt; - Heinz Kabutz announces a new podcast episode featuring Java Champion Kirk Pepperdine, where they “talk some garbage” about Java. He also shares a YouTube link and a page with all podcast feeds. The rest of the page is mostly LinkedIn comments and profile/navigation content.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=UKTqldqVoxg&quot;&gt;Java and Kotlin in Neovim? Yes, really. (IntelliJ IDEA, pre-alpha)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://blog.jetbrains.com/idea/2026/12/java-and-kotlin-by-intellij-idea-comes-to-neovim-an-early-holiday-gift/&quot;&gt;Java and Kotlin by IntelliJ IDEA Comes to Neovim: An Early Holiday Gift - The JetBrains Blog&lt;/a&gt; - JetBrains announces intellij-lsp.nvim, a pre-alpha Neovim plugin that brings first-class Java and Kotlin support from IntelliJ IDEA into Neovim. It offers completions, diagnostics, navigation, refactorings, formatting, run/debug support, and automatic Maven, Gradle, and Bazel detection. The plugin is free and Apache 2.0, while the downloaded language server has a separate license and trial period, and JetBrains asks for feedback because the project is still early.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://youtube.com/watch?v=lTrcM0iP7O4&amp;#x26;is=ghc6Vy3lYHmotYrt&quot;&gt;A nice tutorial on using Spring Boot and Vaadin&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://spring.io/blog/2026/12/08/fullstack-rendering-with-spring-and-compose-html&quot;&gt;Spring Compose HTML Integration Overview&lt;/a&gt; - Spring introduces an experimental spring-compose-html integration for rendering server-side HTML in Spring MVC or WebFlux using Compose HTML and Kotlin. The post explains how typed @Composable components can replace traditional template engines, support optional client-side hydration with Kotlin/Wasm or Kotlin/JS, and work in Java projects too. It also covers performance results, build setup, hot reload, and examples like counters and live feeds.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.infoq.com/news/2026/12/netflix-ja-java-module-toolchain/&quot;&gt;Netflix Previews ja, a Terminal Development Environment for Java Modules, Maven, and Gradle - InfoQ&lt;/a&gt; - InfoQ reports that Netflix has previewed ja, a terminal-based Java development environment for module, Maven, and Gradle projects. It combines tools for resolving dependencies, formatting code, searching symbols, and serving docs, and lets module projects build directly from module-info.java while storing metadata and access requirements in comments and tags. The preview is Apache-2.0 licensed, requires JDK 25+, and is aimed at both developers and coding agents.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.thomasvitale.com/arconia-1-0-boosting-spring-boot/&quot;&gt;Arconia 1.0: Boosting Spring Boot Developer Experience&lt;/a&gt; - The article announces Arconia 1.0, a modular open-source toolkit for Spring Boot that aims to improve developer experience, cloud-native development, and enterprise features. It demonstrates how Dev Services can spin up PostgreSQL and observability tools automatically in development and tests, how the Dev UI replaces the usual error page with an interactive interface, and how OpenTelemetry dashboards and semantic conventions work out of the box. It also covers profile handling, testing support, and incubating features like OpenFeature, Docling, and multitenancy.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://javapro.academy/labs/hands-on-redis&quot;&gt;Redis Course: Caching, Streams and Cluster in Hands-On Labs&lt;/a&gt; - This page advertises a hands-on Redis course with 38 labs across 12 domains, covering topics from keys and caching to locks, Streams, Sentinel, and cluster work. It emphasizes learning on a real Linux machine with Redis 8, using redis-cli, Bash, and VSCodium, with around 23 hours of practice. The course is structured as read-do-break-prove labs, starting with beginner lessons on starting Redis, strings, expiring keys, and safely finding keys with SCAN.&lt;/li&gt;
+&lt;/ul&gt;</content:encoded></item><item><title><![CDATA[Spring AI 2.1.1 and 2.0.4 Available Now]]></title><link>https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now</link><guid isPermaLink="true">https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now</guid><dc:creator><![CDATA[tzolov]]></dc:creator><pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;On behalf of the Spring AI team and everyone who has contributed, I&apos;m happy to announce that Spring AI 2.1.1 and 2.0.4 have been released and are now available from Maven Central!&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;2.1.1:&lt;/strong&gt; &lt;a href=&quot;https://github.com/spring-projects/spring-ai/releases/tag/v2.1.1&quot;&gt;Release notes&lt;/a&gt; | &lt;a href=&quot;https://docs.spring.io/spring-ai/reference/2.1/upgrading/spring-ai-2-1.html#upgrading-to-2-1-1&quot;&gt;Upgrade notes&lt;/a&gt; | &lt;a href=&quot;https://docs.spring.io/spring-ai/reference/2.1/index.html&quot;&gt;Reference documentation&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;2.0.4:&lt;/strong&gt; &lt;a href=&quot;https://github.com/spring-projects/spring-ai/releases/tag/v2.0.4&quot;&gt;Release notes&lt;/a&gt; | &lt;a href=&quot;https://docs.spring.io/spring-ai/reference/2.0-SNAPSHOT/upgrade-notes.html#upgrading-to-2-0-4&quot;&gt;Upgrade notes&lt;/a&gt; | &lt;a href=&quot;https://docs.spring.io/spring-ai/reference/2.0/index.html&quot;&gt;Reference documentation&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;2.1.1 is the first maintenance release of &lt;a href=&quot;https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now&quot;&gt;Spring AI 2.1&lt;/a&gt;, and 2.0.4 continues the 2.0.x line. 2.1.1 is built on Spring Boot 4.2.1 and 2.0.4 on Spring Boot 4.1.4. Both fix three CVEs.&lt;/p&gt;
+&lt;h2 id=&quot;cves-fixed-in-these-releases&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#cves-fixed-in-these-releases&quot; aria-label=&quot;cves fixed in these releases permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;CVEs fixed in these releases&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://spring.io/security/cve-2026-59490&quot;&gt;CVE-2026-59490 - Missing session idle timeout and limit configuration in Spring AI MCP server Streamable HTTP starters&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://spring.io/security/cve-2026-59491&quot;&gt;CVE-2026-59491 - ParagraphPdfDocumentReader is vulnerable to a denial of service when processing untrusted PDF input&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://spring.io/security/cve-2026-59493&quot;&gt;CVE-2026-59493 - Spring AI WebMVC MCP transport permits remote heap exhaustion through an unbounded request body&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;before-you-upgrade&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#before-you-upgrade&quot; aria-label=&quot;before you upgrade permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Before you upgrade&lt;/h2&gt;
+&lt;p&gt;Most applications can upgrade by changing the version, but check the following changes. The upgrade notes have the details.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;The default OpenAI models changed&lt;/strong&gt; in both lines. OpenAI retired &lt;code&gt;gpt-5-mini&lt;/code&gt; on December 11, 2026, and shut down &lt;code&gt;gpt-image-1-mini&lt;/code&gt; on December 1, 2026, so requests that relied on the old defaults fail. The default chat model is now &lt;code&gt;gpt-5.4-mini&lt;/code&gt; (&lt;a href=&quot;https://github.com/spring-projects/spring-ai/pull/7598&quot;&gt;#7598&lt;/a&gt;), and the default image model is &lt;code&gt;gpt-image-2.6-flare&lt;/code&gt; (&lt;a href=&quot;https://github.com/spring-projects/spring-ai/pull/7603&quot;&gt;#7603&lt;/a&gt;). Set the model explicitly if you depend on a specific one.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;RedisVectorStore.searchByText&lt;/code&gt; escapes filter values&lt;/strong&gt; in both lines. A value in a &lt;code&gt;field == &apos;value&apos;&lt;/code&gt; filter expression is now always matched literally. Remove any manual escaping from such values, or they no longer match.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;2.1.1 uses version 2.x of the Google GenAI Java SDK&lt;/strong&gt; (&lt;a href=&quot;https://github.com/spring-projects/spring-ai/pull/7514&quot;&gt;#7514&lt;/a&gt;). The clients that Spring AI builds for the Gemini Developer API keep using the &lt;code&gt;v1beta&lt;/code&gt; API, but a &lt;code&gt;Client&lt;/code&gt; that you build yourself now defaults to &lt;code&gt;v1&lt;/code&gt;, which rejects function calling and the preview models. The upgrade notes show how to set the API version.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;In 2.1.1, the &lt;code&gt;String&lt;/code&gt; constructors of &lt;code&gt;MarkdownDocumentReader&lt;/code&gt; read a single resource&lt;/strong&gt; (&lt;a href=&quot;https://github.com/spring-projects/spring-ai/pull/7583&quot;&gt;#7583&lt;/a&gt;), like the other document readers. A location pattern such as &lt;code&gt;classpath:docs/*.md&lt;/code&gt; is rejected. Resolve the pattern with a &lt;code&gt;ResourcePatternResolver&lt;/code&gt; and pass the resources to the constructor that takes a &lt;code&gt;List&amp;#x3C;Resource&gt;&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;new-in-211&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#new-in-211&quot; aria-label=&quot;new in 211 permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;New in 2.1.1&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Bedrock Converse guardrails&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;The Bedrock Converse chat model &lt;a href=&quot;https://github.com/spring-projects/spring-ai/pull/7577&quot;&gt;supports Amazon Bedrock Guardrails&lt;/a&gt;. Set a guardrail ID and version, in &lt;code&gt;BedrockChatOptions&lt;/code&gt; or with the &lt;code&gt;spring.ai.bedrock.converse.chat.guardrail-*&lt;/code&gt; properties, for calls and streams. A response that the guardrail blocks is reported as filtered, so &lt;code&gt;ChatClient.entity(...)&lt;/code&gt; throws &lt;code&gt;ContentFilteredException&lt;/code&gt;, and the guardrail trace is added to the response metadata.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Modern STDIO connections for MCP clients&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;The modern MCP client, for the &lt;code&gt;2026-07-28&lt;/code&gt; protocol revision, is &lt;a href=&quot;https://github.com/spring-projects/spring-ai/pull/7484&quot;&gt;auto-configured for STDIO connections&lt;/a&gt; as well as Streamable HTTP. Spring AI starts and ends the server process for you. Several fixes make the modern client more robust: it &lt;a href=&quot;https://github.com/spring-projects/spring-ai/pull/7492&quot;&gt;keeps a STDIO server up for its input&lt;/a&gt;, &lt;a href=&quot;https://github.com/spring-projects/spring-ai/pull/7488&quot;&gt;converts schema types on any thread&lt;/a&gt;, &lt;a href=&quot;https://github.com/spring-projects/spring-ai/pull/7493&quot;&gt;loads the context registry&lt;/a&gt;, &lt;a href=&quot;https://github.com/spring-projects/spring-ai/issues/7489&quot;&gt;no longer fails for good after a first request on the common &lt;code&gt;ForkJoinPool&lt;/code&gt;&lt;/a&gt;, and is &lt;a href=&quot;https://github.com/spring-projects/spring-ai/pull/7400&quot;&gt;built with the application&apos;s JSON mapper&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;A Gemini decision model&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;GoogleGenAiDecisionModel&lt;/code&gt; is a &lt;a href=&quot;https://github.com/spring-projects/spring-ai/pull/7516&quot;&gt;new &lt;code&gt;DecisionModel&lt;/code&gt;&lt;/a&gt; backed by the Gemini Decisions API, with its own starter, &lt;code&gt;spring-ai-starter-model-google-genai-decision&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Session API&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;The auto-configured &lt;code&gt;JdbcSessionRepository&lt;/code&gt; can be adjusted with a &lt;a href=&quot;https://github.com/spring-projects/spring-ai/pull/7534&quot;&gt;&lt;code&gt;JdbcSessionRepositoryBuilderCustomizer&lt;/code&gt;&lt;/a&gt; bean, and the session context is &lt;a href=&quot;https://github.com/spring-projects/spring-ai/pull/7513&quot;&gt;kept when a stream is empty&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Fixes&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Gemini streams &lt;a href=&quot;https://github.com/spring-projects/spring-ai/pull/7453&quot;&gt;no longer report the &lt;code&gt;STOP&lt;/code&gt; finish reason on every chunk&lt;/a&gt;, and &lt;code&gt;OllamaEmbeddingModel&lt;/code&gt; &lt;a href=&quot;https://github.com/spring-projects/spring-ai/pull/7373&quot;&gt;reports the right observation metadata&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id=&quot;fixed-in-204&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#fixed-in-204&quot; aria-label=&quot;fixed in 204 permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Fixed in 2.0.4&lt;/h2&gt;
+&lt;p&gt;Anthropic received three fixes: &lt;a href=&quot;https://github.com/spring-projects/spring-ai/pull/7449&quot;&gt;thinking blocks are restored from metadata maps&lt;/a&gt;, &lt;a href=&quot;https://github.com/spring-projects/spring-ai/pull/7424&quot;&gt;a stream can be cancelled during a read&lt;/a&gt;, and &lt;a href=&quot;https://github.com/spring-projects/spring-ai/pull/7386&quot;&gt;&lt;code&gt;$defs&lt;/code&gt; are kept in output and tool schemas&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id=&quot;documentation-and-dependencies&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#documentation-and-dependencies&quot; aria-label=&quot;documentation and dependencies permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Documentation and dependencies&lt;/h2&gt;
+&lt;p&gt;The &lt;a href=&quot;https://github.com/spring-projects/spring-ai/pull/7405&quot;&gt;reference documentation was restructured&lt;/a&gt; around tasks. It now &lt;a href=&quot;https://github.com/spring-projects/spring-ai/pull/7591&quot;&gt;documents &lt;code&gt;Agent&amp;#x3C;I, O&gt;&lt;/code&gt;&lt;/a&gt;, &lt;a href=&quot;https://github.com/spring-projects/spring-ai/pull/7463&quot;&gt;describes the advisor model in four rules&lt;/a&gt;, and covers the &lt;a href=&quot;https://github.com/spring-projects/spring-ai/pull/7540&quot;&gt;jitLLM&lt;/a&gt; and &lt;a href=&quot;https://github.com/spring-projects/spring-ai/pull/7527&quot;&gt;Quixotic AI Jinfer&lt;/a&gt; community integrations.&lt;/p&gt;
+&lt;p&gt;2.1.1 upgrades the MCP Java SDK to &lt;a href=&quot;https://github.com/spring-projects/spring-ai/pull/7597&quot;&gt;2.2.1&lt;/a&gt;, the Anthropic Java SDK to &lt;a href=&quot;https://github.com/spring-projects/spring-ai/pull/7580&quot;&gt;3.18.0&lt;/a&gt; and the Google GenAI SDK to &lt;a href=&quot;https://github.com/spring-projects/spring-ai/pull/7514&quot;&gt;2.7.0&lt;/a&gt;. 2.0.4 upgrades the MCP Java SDK to &lt;a href=&quot;https://github.com/spring-projects/spring-ai/pull/7596&quot;&gt;2.1.1&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id=&quot;spring-ai-agent-and-the-community&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#spring-ai-agent-and-the-community&quot; aria-label=&quot;spring ai agent and the community permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Spring AI Agent and the Community&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/spring-projects-experimental/spring-ai-agent&quot;&gt;Spring AI Agent&lt;/a&gt;, the incubating project for composing and orchestrating agents on top of Spring AI 2.1, released &lt;a href=&quot;https://github.com/spring-projects-experimental/spring-ai-agent/releases/tag/v0.8.0&quot;&gt;0.8.0&lt;/a&gt; and &lt;a href=&quot;https://github.com/spring-projects-experimental/spring-ai-agent/releases/tag/v0.8.1&quot;&gt;0.8.1&lt;/a&gt;. 0.8.1 adds JSON-RPC, HTTP+JSON and gRPC server transports for A2A, with auto-configuration that serves an agent and its agent card. It also supports file parts in A2A messages and agents with non-object inputs as tools, and fixes MCP tool calls from a nested &lt;code&gt;ChatClientAgent&lt;/code&gt; and &lt;code&gt;DELEGATED&lt;/code&gt; propagation with Anthropic extended thinking. To get started, read &lt;a href=&quot;https://spring.io/blog/2026/12/03/spring-ai-agent-announcement&quot;&gt;Introducing Spring AI Agent&lt;/a&gt; and &lt;a href=&quot;https://spring.io/blog/2026/12/09/spring-ai-modelgraphagent&quot;&gt;Inside ModelGraphAgent&lt;/a&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Several &lt;a href=&quot;https://github.com/spring-ai-community&quot;&gt;Spring AI Community&lt;/a&gt; projects moved to Spring AI 2.1:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href=&quot;https://github.com/spring-ai-community/spring-ai-agentcore&quot;&gt;Spring AI AgentCore&lt;/a&gt;&lt;/strong&gt; &lt;a href=&quot;https://github.com/spring-ai-community/spring-ai-agentcore/releases/tag/v2.4.0&quot;&gt;2.4.0&lt;/a&gt; uses the Session API of Spring AI 2.1 for its memory module, and adds the Machine Payments Protocol. &lt;a href=&quot;https://github.com/spring-ai-community/spring-ai-agentcore/releases/tag/v2.4.1&quot;&gt;2.4.1&lt;/a&gt; fixes a rate limiting bypass in the runtime starter.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href=&quot;https://github.com/spring-ai-community/mcp-security&quot;&gt;MCP Security&lt;/a&gt;&lt;/strong&gt; &lt;a href=&quot;https://github.com/spring-ai-community/mcp-security/releases/tag/v0.1.15&quot;&gt;0.1.15&lt;/a&gt; supports Spring Boot 4.2, Spring AI 2.1 and the MCP Java SDK 2.2.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href=&quot;https://github.com/spring-ai-community/spring-ai-watsonx-ai&quot;&gt;Spring AI watsonx.ai&lt;/a&gt;&lt;/strong&gt; &lt;a href=&quot;https://github.com/spring-ai-community/spring-ai-watsonx-ai/releases/tag/2.2.0&quot;&gt;2.2.0&lt;/a&gt; moves to Spring Boot 4.2 and Spring AI 2.1.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href=&quot;https://github.com/spring-ai-community/spring-ai-acp-harness-client&quot;&gt;Spring AI ACP Harness Client&lt;/a&gt;&lt;/strong&gt; &lt;a href=&quot;https://github.com/spring-ai-community/spring-ai-acp-harness-client/releases/tag/v0.9.0&quot;&gt;0.9.0&lt;/a&gt; adds &lt;code&gt;AcpHarnessAgent&lt;/code&gt;, which turns an ACP coding agent into a Spring AI Agent &lt;code&gt;Agent&amp;#x3C;I, O&gt;&lt;/code&gt;: a graph node, a subagent, a parallel branch or a tool.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href=&quot;https://github.com/spring-ai-community/spring-ai-playground&quot;&gt;Spring AI Playground&lt;/a&gt;&lt;/strong&gt; &lt;a href=&quot;https://github.com/spring-ai-community/spring-ai-playground/releases/tag/v0.2.0-M15&quot;&gt;0.2.0-M15&lt;/a&gt; finds servers in the official MCP Registry and connects them without configuration.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Thank you to everyone who contributed to these releases, through code, documentation, issue reports and discussions!&lt;/p&gt;</content:encoded></item><item><title><![CDATA[Spring Cloud 2026.0.1 (aka Paddington) Has Been Released]]></title><link>https://spring.io/blog/2026/12/18/spring-cloud-2026-0-1-has-been-released</link><guid isPermaLink="true">https://spring.io/blog/2026/12/18/spring-cloud-2026-0-1-has-been-released</guid><dc:creator><![CDATA[ryanjbaxter]]></dc:creator><pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;On behalf of the community, I am pleased to announce that the General Availability (RELEASE) of the &lt;a href=&quot;https://cloud.spring.io&quot;&gt;Spring Cloud 2026.0.1&lt;/a&gt; Release Train is available today. The release can be found in &lt;a href=&quot;https://repo1.maven.org/maven2/org/springframework/cloud/spring-cloud-dependencies/2026.0.1/&quot;&gt;Maven Central&lt;/a&gt;. You can check out the 2026.0.1 &lt;a href=&quot;https://github.com/spring-cloud/spring-cloud-release/wiki/Spring-Cloud-2026.0-Release-Notes&quot;&gt;release notes for more information&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id=&quot;notable-changes-in-the-202601-release-train&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#notable-changes-in-the-202601-release-train&quot; aria-label=&quot;notable changes in the 202601 release train permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Notable Changes in the 2026.0.1 Release Train&lt;/h2&gt;
+&lt;p&gt;This release is based on Spring Boot &lt;code&gt;4.2.1&lt;/code&gt;.&lt;/p&gt;
+&lt;h3 id=&quot;spring-cloud-commons&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#spring-cloud-commons&quot; aria-label=&quot;spring cloud commons permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Spring Cloud Commons&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://spring.io/security/cve-2026-123883&quot;&gt;CVE-2026-123883&lt;/a&gt; - Spring Cloud Commons environment key allow-list not applied to the Spring Cloud Bus busenv endpoint&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;spring-cloud-config&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#spring-cloud-config&quot; aria-label=&quot;spring cloud config permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Spring Cloud Config&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://spring.io/security/cve-2026-59447&quot;&gt;CVE-2026-59447&lt;/a&gt; - Spring Cloud Config Server webhook signature validation bypassed when the monitor endpoint path is customized&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://spring.io/security/cve-2026-59453&quot;&gt;CVE-2026-59453&lt;/a&gt; - Spring Cloud Config Server Log Injection&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;spring-cloud-consul&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#spring-cloud-consul&quot; aria-label=&quot;spring cloud consul permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Spring Cloud Consul&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Add support for gRPC health checks (&lt;a href=&quot;https://github.com/spring-cloud/spring-cloud-consul/pull/1054&quot;&gt;#1054&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Allow large YAML documents in Consul config (&lt;a href=&quot;https://github.com/spring-cloud/spring-cloud-consul/pull/1047&quot;&gt;#1047&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;spring-cloud-gateway&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#spring-cloud-gateway&quot; aria-label=&quot;spring cloud gateway permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Spring Cloud Gateway&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://spring.io/security/cve-2026-123901&quot;&gt;CVE-2026-123901&lt;/a&gt; - Spring Cloud Gateway LocalResponseCache may expose response data to other clients&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://spring.io/security/cve-2026-59461&quot;&gt;CVE-2026-59461&lt;/a&gt; - Spring Cloud Gateway Forwarded header injection through the Host header&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://spring.io/security/cve-2026-59482&quot;&gt;CVE-2026-59482&lt;/a&gt; - Spring Cloud Gateway may expose sensitive information to privileged users&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://spring.io/security/cve-2026-59486&quot;&gt;CVE-2026-59486&lt;/a&gt; - Spring Cloud Gateway path traversal with gRPC&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://spring.io/security/cve-2026-59487&quot;&gt;CVE-2026-59487&lt;/a&gt; - Spring Cloud Gateway denial of service through excessive memory use&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;spring-cloud-netflix&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#spring-cloud-netflix&quot; aria-label=&quot;spring cloud netflix permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Spring Cloud Netflix&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Fix missing Bootstrap and jQuery in the Eureka dashboard (&lt;a href=&quot;https://github.com/spring-cloud/spring-cloud-netflix/pull/4638&quot;&gt;#4638&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;spring-cloud-openfeign&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#spring-cloud-openfeign&quot; aria-label=&quot;spring cloud openfeign permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Spring Cloud Openfeign&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Support multiple OAuth2 client registration IDs for Feign clients  (&lt;a href=&quot;https://github.com/spring-cloud/spring-cloud-openfeign/pull/1459&quot;&gt;#1459&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Apply disable-ssl-validation to the HTTP/2 client (&lt;a href=&quot;https://github.com/spring-cloud/spring-cloud-openfeign/pull/1462&quot;&gt;#1462&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;spring-cloud-zookeeper&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#spring-cloud-zookeeper&quot; aria-label=&quot;spring cloud zookeeper permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Spring Cloud Zookeeper&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Implement reactiveProbe in ZookeeperReactiveDiscoveryClient (&lt;a href=&quot;https://github.com/spring-cloud/spring-cloud-zookeeper/pull/476&quot;&gt;#476&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The following modules were updated as part of 2026.0.1:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Module&lt;/th&gt;
+&lt;th&gt;Version&lt;/th&gt;
+&lt;th&gt;Issues&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Spring Cloud Build&lt;/td&gt;
+&lt;td&gt;5.1.1&lt;/td&gt;
+&lt;td&gt;(&lt;a href=&quot;https://github.com/spring-cloud/spring-cloud-build/releases/tag/v5.1.1&quot;&gt;issues&lt;/a&gt;)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Spring Cloud Commons&lt;/td&gt;
+&lt;td&gt;5.1.1&lt;/td&gt;
+&lt;td&gt;(&lt;a href=&quot;https://github.com/spring-cloud/spring-cloud-commons/releases/tag/v5.1.1&quot;&gt;issues&lt;/a&gt;)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Spring Cloud Config&lt;/td&gt;
+&lt;td&gt;5.1.1&lt;/td&gt;
+&lt;td&gt;(&lt;a href=&quot;https://github.com/spring-cloud/spring-cloud-config/releases/tag/v5.1.1&quot;&gt;issues&lt;/a&gt;)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Spring Cloud Consul&lt;/td&gt;
+&lt;td&gt;5.1.1&lt;/td&gt;
+&lt;td&gt;(&lt;a href=&quot;https://github.com/spring-cloud/spring-cloud-consul/releases/tag/v5.1.1&quot;&gt;issues&lt;/a&gt;)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Spring Cloud Function&lt;/td&gt;
+&lt;td&gt;5.1.1&lt;/td&gt;
+&lt;td&gt;(&lt;a href=&quot;https://github.com/spring-cloud/spring-cloud-function/releases/tag/v5.1.1&quot;&gt;issues&lt;/a&gt;)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Spring Cloud Gateway&lt;/td&gt;
+&lt;td&gt;5.1.1&lt;/td&gt;
+&lt;td&gt;(&lt;a href=&quot;https://github.com/spring-cloud/spring-cloud-gateway/releases/tag/v5.1.1&quot;&gt;issues&lt;/a&gt;)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Spring Cloud Kubernetes&lt;/td&gt;
+&lt;td&gt;5.1.1&lt;/td&gt;
+&lt;td&gt;(&lt;a href=&quot;https://github.com/spring-cloud/spring-cloud-kubernetes/releases/tag/v5.1.1&quot;&gt;issues&lt;/a&gt;)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Spring Cloud Netflix&lt;/td&gt;
+&lt;td&gt;5.1.1&lt;/td&gt;
+&lt;td&gt;(&lt;a href=&quot;https://github.com/spring-cloud/spring-cloud-netflix/releases/tag/v5.1.1&quot;&gt;issues&lt;/a&gt;)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Spring Cloud Openfeign&lt;/td&gt;
+&lt;td&gt;5.1.1&lt;/td&gt;
+&lt;td&gt;(&lt;a href=&quot;https://github.com/spring-cloud/spring-cloud-openfeign/releases/tag/v5.1.1&quot;&gt;issues&lt;/a&gt;)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Spring Cloud Starter Build&lt;/td&gt;
+&lt;td&gt;2026.0.1&lt;/td&gt;
+&lt;td&gt;(&lt;a href=&quot;https://github.com/spring-cloud/spring-cloud-release/releases/tag/v2026.0.1&quot;&gt;issues&lt;/a&gt;)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Spring Cloud Stream&lt;/td&gt;
+&lt;td&gt;5.1.1&lt;/td&gt;
+&lt;td&gt;(&lt;a href=&quot;https://github.com/spring-cloud/spring-cloud-stream/releases/tag/v5.1.1&quot;&gt;issues&lt;/a&gt;)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Spring Cloud Vault&lt;/td&gt;
+&lt;td&gt;5.1.1&lt;/td&gt;
+&lt;td&gt;(&lt;a href=&quot;https://github.com/spring-cloud/spring-cloud-vault/releases/tag/v5.1.1&quot;&gt;issues&lt;/a&gt;)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Spring Cloud Zookeeper&lt;/td&gt;
+&lt;td&gt;5.1.1&lt;/td&gt;
+&lt;td&gt;(&lt;a href=&quot;https://github.com/spring-cloud/spring-cloud-zookeeper/releases/tag/v5.1.1&quot;&gt;issues&lt;/a&gt;)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;As always, we welcome feedback on &lt;a href=&quot;https://github.com/spring-cloud/&quot;&gt;GitHub&lt;/a&gt;, on &lt;a href=&quot;https://gitter.im/spring-cloud/spring-cloud&quot;&gt;Gitter&lt;/a&gt;, on &lt;a href=&quot;https://stackoverflow.com/questions/tagged/spring-cloud&quot;&gt;Stack Overflow&lt;/a&gt;, or on &lt;a href=&quot;https://twitter.com/SpringCloud&quot;&gt;Twitter&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;To get started with Maven with a BOM (dependency management only):&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;
+&amp;#x3C;dependencyManagement&gt;
+    &amp;#x3C;dependencies&gt;
+        &amp;#x3C;dependency&gt;
+            &amp;#x3C;groupId&gt;org.springframework.cloud&amp;#x3C;/groupId&gt;
+            &amp;#x3C;artifactId&gt;spring-cloud-dependencies&amp;#x3C;/artifactId&gt;
+            &amp;#x3C;version&gt;2026.0.1&amp;#x3C;/version&gt;
+            &amp;#x3C;type&gt;pom&amp;#x3C;/type&gt;
+            &amp;#x3C;scope&gt;import&amp;#x3C;/scope&gt;
+        &amp;#x3C;/dependency&gt;
+    &amp;#x3C;/dependencies&gt;
+&amp;#x3C;/dependencyManagement&gt;
+&amp;#x3C;dependencies&gt;
+    &amp;#x3C;dependency&gt;
+        &amp;#x3C;groupId&gt;org.springframework.cloud&amp;#x3C;/groupId&gt;
+        &amp;#x3C;artifactId&gt;spring-cloud-starter-config&amp;#x3C;/artifactId&gt;
+    &amp;#x3C;/dependency&gt;
+    &amp;#x3C;dependency&gt;
+        &amp;#x3C;groupId&gt;org.springframework.cloud&amp;#x3C;/groupId&gt;
+        &amp;#x3C;artifactId&gt;spring-cloud-starter-netflix-eureka-client&amp;#x3C;/artifactId&gt;
+    &amp;#x3C;/dependency&gt;
+    ...
+&amp;#x3C;/dependencies&gt;
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;or with Gradle:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;buildscript {
+dependencies {
+classpath &quot;io.spring.gradle:dependency-management-plugin:1.0.2.RELEASE&quot;
+}
+}
+
+
+
+apply plugin: &quot;io.spring.dependency-management&quot;
+
+dependencyManagement {
+imports {
+mavenBom &apos;org.springframework.cloud:spring-cloud-dependencies:2026.0.1&apos;
+}
+}
+
+dependencies {
+compile &apos;org.springframework.cloud:spring-cloud-starter-config&apos;
+compile &apos;org.springframework.cloud:spring-cloud-starter-netflix-eureka-client&apos;
+...
+}
+&lt;/code&gt;&lt;/pre&gt;</content:encoded></item><item><title><![CDATA[Spring Cloud 2025.1.6 (aka Oakwood) Has Been Released]]></title><link>https://spring.io/blog/2026/12/18/spring-cloud-2025-1-6-has-been-released</link><guid isPermaLink="true">https://spring.io/blog/2026/12/18/spring-cloud-2025-1-6-has-been-released</guid><dc:creator><![CDATA[ryanjbaxter]]></dc:creator><pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;On behalf of the community, I am pleased to announce that the General Availability (RELEASE) of the &lt;a href=&quot;https://cloud.spring.io&quot;&gt;Spring Cloud 2025.1.6&lt;/a&gt; Release Train is available today. The release can be found in &lt;a href=&quot;https://repo1.maven.org/maven2/org/springframework/cloud/spring-cloud-dependencies/2025.1.6/&quot;&gt;Maven Central&lt;/a&gt;. You can check out the 2025.1.6 &lt;a href=&quot;https://github.com/spring-cloud/spring-cloud-release/wiki/Spring-Cloud-2025.1-Release-Notes&quot;&gt;release notes for more information&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id=&quot;notable-changes-in-the-202516-release-train&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#notable-changes-in-the-202516-release-train&quot; aria-label=&quot;notable changes in the 202516 release train permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Notable Changes in the 2025.1.6 Release Train&lt;/h2&gt;
+&lt;p&gt;This release is based on Spring Boot &lt;code&gt;4.0.11&lt;/code&gt;.&lt;/p&gt;
+&lt;h3 id=&quot;spring-cloud-commons&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#spring-cloud-commons&quot; aria-label=&quot;spring cloud commons permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Spring Cloud Commons&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://spring.io/security/cve-2026-123883&quot;&gt;CVE-2026-123883&lt;/a&gt; - Spring Cloud Commons environment key allow-list not applied to the Spring Cloud Bus busenv endpoint&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;spring-cloud-config&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#spring-cloud-config&quot; aria-label=&quot;spring cloud config permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Spring Cloud Config&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://spring.io/security/cve-2026-59447&quot;&gt;CVE-2026-59447&lt;/a&gt; - Spring Cloud Config Server webhook signature validation bypassed when the monitor endpoint path is customized&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://spring.io/security/cve-2026-59453&quot;&gt;CVE-2026-59453&lt;/a&gt; - Spring Cloud Config Server Log Injection&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;spring-cloud-gateway&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#spring-cloud-gateway&quot; aria-label=&quot;spring cloud gateway permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Spring Cloud Gateway&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://spring.io/security/cve-2026-123901&quot;&gt;CVE-2026-123901&lt;/a&gt; - Spring Cloud Gateway LocalResponseCache may expose response data to other clients&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://spring.io/security/cve-2026-59461&quot;&gt;CVE-2026-59461&lt;/a&gt; - Spring Cloud Gateway Forwarded header injection through the Host header&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://spring.io/security/cve-2026-59482&quot;&gt;CVE-2026-59482&lt;/a&gt; - Spring Cloud Gateway may expose sensitive information to privileged users&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://spring.io/security/cve-2026-59486&quot;&gt;CVE-2026-59486&lt;/a&gt; - Spring Cloud Gateway path traversal with gRPC&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://spring.io/security/cve-2026-59487&quot;&gt;CVE-2026-59487&lt;/a&gt; - Spring Cloud Gateway denial of service through excessive memory use&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The following modules were updated as part of 2025.1.6:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Module&lt;/th&gt;
+&lt;th&gt;Version&lt;/th&gt;
+&lt;th&gt;Issues&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Spring Cloud Build&lt;/td&gt;
+&lt;td&gt;5.0.6&lt;/td&gt;
+&lt;td&gt;(&lt;a href=&quot;https://github.com/spring-cloud/spring-cloud-build/releases/tag/v5.0.6&quot;&gt;issues&lt;/a&gt;)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Spring Cloud Bus&lt;/td&gt;
+&lt;td&gt;5.0.5&lt;/td&gt;
+&lt;td&gt;(&lt;a href=&quot;https://github.com/spring-cloud/spring-cloud-bus/releases/tag/v5.0.5&quot;&gt;issues&lt;/a&gt;)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Spring Cloud Commons&lt;/td&gt;
+&lt;td&gt;5.0.6&lt;/td&gt;
+&lt;td&gt;(&lt;a href=&quot;https://github.com/spring-cloud/spring-cloud-commons/releases/tag/v5.0.6&quot;&gt;issues&lt;/a&gt;)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Spring Cloud Config&lt;/td&gt;
+&lt;td&gt;5.0.8&lt;/td&gt;
+&lt;td&gt;(&lt;a href=&quot;https://github.com/spring-cloud/spring-cloud-config/releases/tag/v5.0.8&quot;&gt;issues&lt;/a&gt;)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Spring Cloud Function&lt;/td&gt;
+&lt;td&gt;5.0.7&lt;/td&gt;
+&lt;td&gt;(&lt;a href=&quot;https://github.com/spring-cloud/spring-cloud-function/releases/tag/v5.0.7&quot;&gt;issues&lt;/a&gt;)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Spring Cloud Gateway&lt;/td&gt;
+&lt;td&gt;5.0.6&lt;/td&gt;
+&lt;td&gt;(&lt;a href=&quot;https://github.com/spring-cloud/spring-cloud-gateway/releases/tag/v5.0.6&quot;&gt;issues&lt;/a&gt;)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Spring Cloud Kubernetes&lt;/td&gt;
+&lt;td&gt;5.0.6&lt;/td&gt;
+&lt;td&gt;(&lt;a href=&quot;https://github.com/spring-cloud/spring-cloud-kubernetes/releases/tag/v5.0.6&quot;&gt;issues&lt;/a&gt;)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Spring Cloud Starter Build&lt;/td&gt;
+&lt;td&gt;2025.1.6&lt;/td&gt;
+&lt;td&gt;(&lt;a href=&quot;https://github.com/spring-cloud/spring-cloud-release/releases/tag/v2025.1.6&quot;&gt;issues&lt;/a&gt;)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Spring Cloud Stream&lt;/td&gt;
+&lt;td&gt;5.0.6&lt;/td&gt;
+&lt;td&gt;(&lt;a href=&quot;https://github.com/spring-cloud/spring-cloud-stream/releases/tag/v5.0.6&quot;&gt;issues&lt;/a&gt;)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Spring Cloud Vault&lt;/td&gt;
+&lt;td&gt;5.0.5&lt;/td&gt;
+&lt;td&gt;(&lt;a href=&quot;https://github.com/spring-cloud/spring-cloud-vault/releases/tag/v5.0.5&quot;&gt;issues&lt;/a&gt;)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;As always, we welcome feedback on &lt;a href=&quot;https://github.com/spring-cloud/&quot;&gt;GitHub&lt;/a&gt;, on &lt;a href=&quot;https://gitter.im/spring-cloud/spring-cloud&quot;&gt;Gitter&lt;/a&gt;, on &lt;a href=&quot;https://stackoverflow.com/questions/tagged/spring-cloud&quot;&gt;Stack Overflow&lt;/a&gt;, or on &lt;a href=&quot;https://twitter.com/SpringCloud&quot;&gt;Twitter&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;To get started with Maven with a BOM (dependency management only):&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;
+&amp;#x3C;dependencyManagement&gt;
+    &amp;#x3C;dependencies&gt;
+        &amp;#x3C;dependency&gt;
+            &amp;#x3C;groupId&gt;org.springframework.cloud&amp;#x3C;/groupId&gt;
+            &amp;#x3C;artifactId&gt;spring-cloud-dependencies&amp;#x3C;/artifactId&gt;
+            &amp;#x3C;version&gt;2025.1.6&amp;#x3C;/version&gt;
+            &amp;#x3C;type&gt;pom&amp;#x3C;/type&gt;
+            &amp;#x3C;scope&gt;import&amp;#x3C;/scope&gt;
+        &amp;#x3C;/dependency&gt;
+    &amp;#x3C;/dependencies&gt;
+&amp;#x3C;/dependencyManagement&gt;
+&amp;#x3C;dependencies&gt;
+    &amp;#x3C;dependency&gt;
+        &amp;#x3C;groupId&gt;org.springframework.cloud&amp;#x3C;/groupId&gt;
+        &amp;#x3C;artifactId&gt;spring-cloud-starter-config&amp;#x3C;/artifactId&gt;
+    &amp;#x3C;/dependency&gt;
+    &amp;#x3C;dependency&gt;
+        &amp;#x3C;groupId&gt;org.springframework.cloud&amp;#x3C;/groupId&gt;
+        &amp;#x3C;artifactId&gt;spring-cloud-starter-netflix-eureka-client&amp;#x3C;/artifactId&gt;
+    &amp;#x3C;/dependency&gt;
+    ...
+&amp;#x3C;/dependencies&gt;
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;or with Gradle:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;buildscript {
+dependencies {
+classpath &quot;io.spring.gradle:dependency-management-plugin:1.0.2.RELEASE&quot;
+}
+}
+
+
+
+apply plugin: &quot;io.spring.dependency-management&quot;
+
+dependencyManagement {
+imports {
+mavenBom &apos;org.springframework.cloud:spring-cloud-dependencies:2025.1.6&apos;
+}
+}
+
+dependencies {
+compile &apos;org.springframework.cloud:spring-cloud-starter-config&apos;
+compile &apos;org.springframework.cloud:spring-cloud-starter-netflix-eureka-client&apos;
+...
+}
+&lt;/code&gt;&lt;/pre&gt;</content:encoded></item></channel></rss>

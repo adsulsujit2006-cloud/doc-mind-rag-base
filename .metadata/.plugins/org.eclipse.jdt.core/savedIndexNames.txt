@@ -1,0 +1,2 @@
+INDEX VERSION 1.131+D:\docmind\.metadata\.plugins\org.eclipse.jdt.core
+9035037.index
